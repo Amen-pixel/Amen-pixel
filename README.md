@@ -189,10 +189,7 @@ print(me)
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Amen-pixel&theme=dark" alt="Série de contributions GitHub" />
 </p>
 
-
 ## 🚀 Projets Phares
-
-
 
 ## 🌐 IFRI MentorLink
 
@@ -200,6 +197,7 @@ Plateforme web de mise en relation de mentorat étudiant.
 
 Architecture :
 
+```text
 Flask
   │
   ▼
@@ -216,33 +214,58 @@ Architecture Full-Stack
   │
   ▼
 Messagerie en temps réel
+```
+
+## 📲 ScanTrack
+
+Plateforme web de génération et de gestion de QR codes dynamiques avec limite de scans et suivi analytique.
+
+Architecture :
+
+```text
+React (Vite)
+  │
+  ▼
+Laravel 13 & Sanctum (PHP 8.4)
+  │
+  ▼
+Moteur de Redirection Atomique
+  │
+  ▼
+Géolocalisation IP & Limite de Scans
+  │
+  ▼
+Analytique Temps Réel (Recharts & Leaflet)
+```
 
 ## 🇧🇯 Cotonou-Immo-IA
 
 Pipeline Machine Learning pour la prédiction des prix de l'immobilier à Cotonou.
 
 Technologies :
- 
- Scikit-learn
+
+```text
+Scikit-learn
   │
   ▼
- Random Forest
+Random Forest
   │
   ▼
- FastAPI
+FastAPI
   │
   ▼
- Streamlit
+Streamlit
   │
   ▼
- Joblib
+Joblib
   │
-  ▼ 
- Python
-   
+  ▼
+Python
+```
 
 Architecture :
 
+```text
 Utilisateur
      │
      ▼
@@ -259,6 +282,7 @@ Random Forest
      │
      ▼
 Prix immobilier
+```
 
 ## 🚘 Vidéo-Verbalisation
 
@@ -266,6 +290,7 @@ Système de détection et de suivi automatique d'infractions routières.
 
 Technologies :
 
+```text
 YOLO26
   │
   ▼
@@ -279,6 +304,7 @@ Computer Vision
   │
   ▼
 CPU Optimization
+```
 
 ## 💰 Finances Pro
 
@@ -286,6 +312,7 @@ Application de bureau autonome pour la gestion financière par projet et le suiv
 
 Architecture :
 
+```text
 Java 21
   │
   ▼
@@ -293,7 +320,7 @@ Java Swing & Graphics2D
   │
   ▼
 Architecture Desktop Standalone
-  │ 
+  │
   ▼
 Persistance Locale & Sauvegarde ZIP
   │
@@ -302,6 +329,8 @@ Verrouillage PIN & Rapports PDF
   │
   ▼
 Packaging Natif (jpackage .exe)
+```
+
 
 
 ## 🧠 Domaines d'intérêt

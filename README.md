@@ -190,225 +190,238 @@ print(me)
 </p>
 
 
-🚀 Projets Phares
+## 🚀 Projets Phares
 
-
-🏥 CareHub
+## 🏥 CareHub
 
 Plateforme SaaS B2B multi-tenant de gestion de clinique avec facturation en FCFA et paiements Mobile Money.
-Architecture :
-text
-Next.js 14 (TypeScript)
-  
-  │
-  ▼
-  
-Laravel 12 & PostgreSQL 16 (PHP 8.4)
-  
-  │
-  ▼
-  
-Multi-Tenancy & RBAC (5 rôles)
-  
-  │
-  ▼
-  
-Auth JWT HttpOnly & Rotation Refresh Token
-  
-  │
-  ▼
-  
-Paiements FedaPay / KKiaPay (Webhooks HMAC) & PDF
-  
-  │
-  ▼
-  
-Docker Compose & CI/CD GitHub Actions (24 tests)
-Utilisez le code avec précaution.
 
-📲 ScanTrack
+Architecture :
+
+```text
+Next.js 14 (TypeScript)
+
+  │
+  ▼
+
+Laravel 12 & PostgreSQL 16 (PHP 8.4)
+
+  │
+  ▼
+
+Multi-Tenancy & RBAC (5 rôles)
+
+  │
+  ▼
+
+Auth JWT HttpOnly & Rotation Refresh Token
+
+  │
+  ▼
+
+Paiements FedaPay / KKiaPay (Webhooks HMAC) & PDF
+
+  │
+  ▼
+
+Docker Compose & CI/CD GitHub Actions (24 tests)
+```
+
+## 📲 ScanTrack
 
 Plateforme web de génération et de gestion de QR codes dynamiques avec limite de scans et suivi analytique.
-Architecture :
-text
-React (Vite)
-  
-  │
-  ▼
-  
-Laravel 13 & Sanctum (PHP 8.4)
-  
-  │
-  ▼
-  
-Moteur de Redirection Atomique
-  
-  │
-  ▼
-  
-Géolocalisation IP & Limite de Scans
-  
-  │
-  ▼
-  
-Analytique Temps Réel (Recharts & Leaflet)
-Utilisez le code avec précaution.
 
-🚘 Vidéo-Verbalisation
+Architecture :
+
+```text
+React (Vite)
+
+  │
+  ▼
+
+Laravel 13 & Sanctum (PHP 8.4)
+
+  │
+  ▼
+
+Moteur de Redirection Atomique
+
+  │
+  ▼
+
+Géolocalisation IP & Limite de Scans
+
+  │
+  ▼
+
+Analytique Temps Réel (Recharts & Leaflet)
+```
+
+## 🚘 Vidéo-Verbalisation
 
 Système de détection et de suivi automatique d'infractions routières.
-Technologies :
-text
-YOLO26
-  
-  │
-  ▼
-  
-PyTorch
-  
-  │
-  ▼
-  
-ByteTrack
-  
-  │
-  ▼
-  
-Computer Vision
-  
-  │
-  ▼
-  
-CPU Optimization
-Utilisez le code avec précaution.
 
-🇧🇯 Cotonou-Immo-IA
+Technologies :
+
+```text
+YOLO26
+
+  │
+  ▼
+
+PyTorch
+
+  │
+  ▼
+
+ByteTrack
+
+  │
+  ▼
+
+Computer Vision
+
+  │
+  ▼
+
+CPU Optimization
+```
+
+## 🇧🇯 Cotonou-Immo-IA
 
 Pipeline Machine Learning pour la prédiction des prix de l'immobilier à Cotonou.
-Technologies :
-text
-Scikit-learn
-  
-  │
-  ▼
-  
-Random Forest
-  
-  │
-  ▼
-  
-FastAPI
-  
-  │
-  ▼
-  
-Streamlit
-  
-  │
-  ▼
-  
-Joblib
-  
-  │
-  ▼
-  
-Python
-Utilisez le code avec précaution.
-Architecture :
-text
-Utilisateur
-     
-     │
-     ▼
-     
-Streamlit
-     
-     │
-     ▼
-     
-FastAPI
-     
-     │
-     ▼
-     
-Machine Learning
-     
-     │
-     ▼
-     
-Random Forest
-     
-     │
-     ▼
-     
-Prix immobilier
-Utilisez le code avec précaution.
 
-🌐 IFRI MentorLink
+Technologies :
+
+```text
+Scikit-learn
+
+  │
+  ▼
+
+Random Forest
+
+  │
+  ▼
+
+FastAPI
+
+  │
+  ▼
+
+Streamlit
+
+  │
+  ▼
+
+Joblib
+
+  │
+  ▼
+
+Python
+```
+
+Architecture :
+
+```text
+Utilisateur
+
+     │
+     ▼
+
+Streamlit
+
+     │
+     ▼
+
+FastAPI
+
+     │
+     ▼
+
+Machine Learning
+
+     │
+     ▼
+
+Random Forest
+
+     │
+     ▼
+
+Prix immobilier
+```
+
+## 🌐 IFRI MentorLink
 
 Plateforme web de mise en relation de mentorat étudiant.
-Architecture :
-text
-Flask
-  
-  │
-  ▼
-  
-MySQL
-  
-  │
-  ▼
-  
-SQLAlchemy
-  
-  │
-  ▼
-  
-Flask-SocketIO
-  
-  │
-  ▼
-  
-Architecture Full-Stack
-  
-  │
-  ▼
-  
-Messagerie en temps réel
-Utilisez le code avec précaution.
 
-💰 Finances Pro
+Architecture :
+
+```text
+Flask
+
+  │
+  ▼
+
+MySQL
+
+  │
+  ▼
+
+SQLAlchemy
+
+  │
+  ▼
+
+Flask-SocketIO
+
+  │
+  ▼
+
+Architecture Full-Stack
+
+  │
+  ▼
+
+Messagerie en temps réel
+```
+
+## 💰 Finances Pro
 
 Application de bureau autonome pour la gestion financière par projet et le suivi d'épargne en FCFA.
+
 Architecture :
-text
+
+```text
 Java 21
-  
+
   │
   ▼
-  
+
 Java Swing & Graphics2D
-  
+
   │
   ▼
-  
+
 Architecture Desktop Standalone
-  
+
   │
   ▼
-  
+
 Persistance Locale & Sauvegarde ZIP
-  
+
   │
   ▼
-  
+
 Verrouillage PIN & Rapports PDF
-  
+
   │
   ▼
-  
+
 Packaging Natif (jpackage .exe)
-Utilisez le code avec précaution.
+```
 
 
 

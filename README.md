@@ -188,13 +188,14 @@ print(me)
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Amen-pixel&theme=dark" alt="Série de contributions GitHub" />
 </p>
+
+
 🚀 Projets Phares
 
 
-🏥 CareHub — SaaS B2B Multi-Tenant
+🏥 CareHub
 
-Plateforme SaaS de gestion de clinique multi-organisations (patients, agenda anti-chevauchement, facturation en FCFA et paiements Mobile Money).
-Démo en ligne : https://carehub-web.onrender.com
+Plateforme SaaS B2B multi-tenant de gestion de clinique avec facturation en FCFA et paiements Mobile Money.
 Architecture :
 text
 Next.js 14 (TypeScript)
@@ -217,7 +218,7 @@ Utilisez le code avec précaution.
 
 📲 ScanTrack
 
-Plateforme web de génération et de gestion de QR codes dynamiques avec limite de scans et suivi analytique (développement principal de l'architecture et des fonctionnalités).
+Plateforme web de génération et de gestion de QR codes dynamiques avec limite de scans et suivi analytique.
 Architecture :
 text
 React (Vite)
@@ -237,7 +238,7 @@ Utilisez le code avec précaution.
 
 🚘 Vidéo-Verbalisation
 
-Système de détection et de suivi automatique d'infractions routières en temps réel.
+Système de détection et de suivi automatique d'infractions routières.
 Technologies :
 text
 YOLO26
@@ -299,7 +300,7 @@ Utilisez le code avec précaution.
 
 🌐 IFRI MentorLink
 
-Plateforme web de mise en relation de mentorat étudiant avec messagerie instantanée.
+Plateforme web de mise en relation de mentorat étudiant.
 Architecture :
 text
 Flask
@@ -342,7 +343,6 @@ Verrouillage PIN & Rapports PDF
   ▼
 Packaging Natif (jpackage .exe)
 Utilisez le code avec précaution.
-
 
 
 ## 🧠 Domaines d'intérêt

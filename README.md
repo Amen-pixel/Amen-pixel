@@ -287,72 +287,36 @@ Computer Vision
 
 CPU Optimization
 ```
-
 ## 🇧🇯 Cotonou-Immo-IA
 
-Pipeline Machine Learning pour la prédiction des prix de l'immobilier à Cotonou.
+Pipeline Machine Learning reproductible pour la prédiction des prix de l'immobilier à Cotonou.
 
 Technologies :
 
 ```text
-Scikit-learn
+Scikit-learn (HistGradientBoosting)
 
   │
   ▼
 
-Random Forest
+Pipeline & Validation Croisée 5-Fold
 
   │
   ▼
 
-FastAPI
+FastAPI & Pydantic
 
   │
   ▼
 
-Streamlit
+Streamlit (Modes Clair & Sombre)
 
   │
   ▼
 
-Joblib
-
-  │
-  ▼
-
-Python
+Docker Compose & CI GitHub Actions
 ```
 
-Architecture :
-
-```text
-Utilisateur
-
-     │
-     ▼
-
-Streamlit
-
-     │
-     ▼
-
-FastAPI
-
-     │
-     ▼
-
-Machine Learning
-
-     │
-     ▼
-
-Random Forest
-
-     │
-     ▼
-
-Prix immobilier
-```
 
 ## 🌐 IFRI MentorLink
 

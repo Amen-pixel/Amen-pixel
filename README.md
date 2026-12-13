@@ -222,7 +222,6 @@ Paiements FedaPay / KKiaPay (Webhooks HMAC) & PDF
 
 Docker Compose & CI/CD GitHub Actions (24 tests)
 ```
-
 ## 📲 ScanTrack
 
 Plateforme web de génération et de gestion de QR codes dynamiques avec limite de scans et suivi analytique.
@@ -230,7 +229,7 @@ Plateforme web de génération et de gestion de QR codes dynamiques avec limite 
 Architecture :
 
 ```text
-React (Vite)
+React 19 (Vite 8)
 
   │
   ▼
@@ -240,18 +239,24 @@ Laravel 13 & Sanctum (PHP 8.4)
   │
   ▼
 
-Moteur de Redirection Atomique
+PostgreSQL (Neon) & SQLite
 
   │
   ▼
 
-Géolocalisation IP & Limite de Scans
+Moteur de Redirection Atomique & Géolocalisation IP
 
   │
   ▼
 
 Analytique Temps Réel (Recharts & Leaflet)
+
+  │
+  ▼
+
+Docker Compose & CI GitHub Actions
 ```
+
 
 ## 🚘 Vidéo-Verbalisation
 

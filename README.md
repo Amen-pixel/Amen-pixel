@@ -165,7 +165,7 @@ print(me)
 
 <p align="center">
   <img
-    src="./full-stack-orbit.gif"
+    src="Rotation néon Full Stack Developer - améliorée.gif"
     alt="Full Stack Developer - Technology Stack"
     width="100%"
   />

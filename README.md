@@ -163,13 +163,7 @@ print(me)
 | **DevOps & Outils** | <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/> |
 
 
-<p align="center">
-  <img
-    src="Rotation néon Full Stack Developer - améliorée.gif"
-    alt="Full Stack Developer - Technology Stack"
-    width="100%"
-  />
-</p>
+
 
 
 ## 📊 Mes Statistiques GitHub
